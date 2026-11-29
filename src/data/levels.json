@@ -1348,20 +1348,25 @@
     {
       "id": "w3-02",
       "title": {
-        "en": "Project: concept (II)",
-        "es": "Proyecto: concept (II)",
-        "ca": "Projecte: concept (II)"
+        "en": "Optimizing Unity for VR",
+        "es": "Optimización de Unity para VR",
+        "ca": "Optimització de Unity per a VR"
       },
       "world": 3,
       "stage": "final-project",
       "category": "project",
       "optional": false,
       "summary": {
-        "en": "Final project: concept · Final project hand-in: concept",
-        "es": "Trabajo final: concept · Entrega del trabajo final: concept",
-        "ca": "Projecte Final d'Assignatura: Concept · Entrega Treball Final d'Assignatura: Concept"
+        "en": "Optimizing Unity for VR · Final project: concept · Final project hand-in: concept",
+        "es": "Optimización de Unity para VR · Trabajo final: concept · Entrega del trabajo final: concept",
+        "ca": "Optimització de Unity per a VR · Projecte Final d'Assignatura: Concept · Entrega Treball Final d'Assignatura: Concept"
       },
       "contents": [
+        {
+          "en": "Optimizing Unity for VR: project settings, meshes, culling and the Profiler",
+          "es": "Optimización de Unity para VR: ajustes del proyecto, mallas, culling y el Profiler",
+          "ca": "Optimització de Unity per a VR: ajustos del projecte, malles, culling i el Profiler"
+        },
         {
           "en": "Final project: concept",
           "es": "Trabajo final: concept",
@@ -1374,6 +1379,11 @@
         }
       ],
       "todos": [],
+      "slides": {
+        "type": "canva",
+        "source": "https://www.canva.com/design/DAHb3CNWz28/2QXCFerLKY3t9Dr3Sx4nrw/view?embed"
+      },
+      "bibliography": "content/bibliography/w3-02.md",
       "deliverable": {
         "label": "Treball Final d'Assignatura, Concept",
         "kind": "graded"
