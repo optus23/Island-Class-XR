@@ -370,10 +370,10 @@ answer to every count question**, never this paragraph and never the board:
 data with nothing to edit. Read this section for the SHAPE — three worlds, two
 castles, a re-evaluation hanging off the last one — and measure the rest.
 
-**What `levels.json` holds today**: 28 levels = **26 on the main path**
-(**7 / 9 / 10** per world, including the two castles) plus **2 optional** — the
+**What `levels.json` holds today**: 25 levels = **23 on the main path**
+(**7 / 9 / 7** per world, including the two castles) plus **2 optional** — the
 Mono/Stereoscopic "Actitud" activity (`w1-att-01`) and the re-evaluation. Of the
-26, **24 are classes** and 2 are exams; the nav reads "Sesión N / 26". A second
+23, **21 are classes** and 2 are exams; the nav reads "Sesión N / 23". A second
 "Actitud" node (`w2-att-01`, "Activitat: Presentació") existed until
 13 September 2026, when Marc dropped it from the syllabus — removed rather than
 kept-but-unlisted, so it does not linger as dead, unreferenced data.
@@ -429,6 +429,13 @@ contents, and the project concept was always world 3's own first session — so
 world 2 ends at 2-9 and **world 3 moved up into the freed class day**, opening
 on 18 November instead of 23. Every world-3 date shifts one class day earlier
 and 21 December falls off the end. The course is **26**.
+
+**AND WORLD 3 LOST THREE DEVELOPMENT DAYS.** Marc, 9 December 2026: four
+yellow dots left counting that day, then the castle. 3-3 became the VR Game
+Design class, the set up moved to 3-4 and 3-5 (its hand-in flag with it, on
+3-5), 3-6 is the one development day, and `w3-07`..`w3-09` were deleted. The
+course is **23**. His DAY 18 cover reads "Session 18 / 22": the numerator is
+still one behind, so the 22 is his count, not the island's.
 
 **WHEN A HAND-IN FLAG MOVES, ITS LINE OF COPY MOVES WITH IT.** The Meta
 Building Blocks flag went from the dissolved level to 2-9, and `w3-xrit-02`

@@ -1392,6 +1392,36 @@
     {
       "id": "w3-03",
       "title": {
+        "en": "VR Game Design",
+        "es": "Diseño de juegos VR",
+        "ca": "Disseny de jocs VR"
+      },
+      "world": 3,
+      "stage": "final-project",
+      "category": "project",
+      "optional": false,
+      "summary": {
+        "en": "VR Game Design: core loop, MDA, emergent gameplay, tutorials and player guidance",
+        "es": "Diseño de juegos VR: core loop, MDA, gameplay emergente, tutoriales y guía al jugador",
+        "ca": "Disseny de jocs VR: core loop, MDA, gameplay emergent, tutorials i guia al jugador"
+      },
+      "contents": [
+        {
+          "en": "VR Game Design: core loop, MDA, emergent gameplay, tutorials and player guidance",
+          "es": "Diseño de juegos VR: core loop, MDA, gameplay emergente, tutoriales y guía al jugador",
+          "ca": "Disseny de jocs VR: core loop, MDA, gameplay emergent, tutorials i guia al jugador"
+        }
+      ],
+      "todos": [],
+      "slides": {
+        "type": "canva",
+        "source": "https://www.canva.com/design/DAHdPctxuVg/QUqo88QMRdpyb1LmXEmdxg/view?embed"
+      },
+      "bibliography": "content/bibliography/w3-03.md"
+    },
+    {
+      "id": "w3-04",
+      "title": {
         "en": "Project: software and hardware set-up",
         "es": "Proyecto: set up de software y hardware",
         "ca": "Projecte: set up de software i hardware"
@@ -1415,7 +1445,7 @@
       "todos": []
     },
     {
-      "id": "w3-04",
+      "id": "w3-05",
       "title": {
         "en": "Project: the set-up hand-in",
         "es": "Proyecto: entrega del set up",
@@ -1442,56 +1472,6 @@
           "ca": "Entrega Treball Final d'Assignatura: Set Up"
         }
       ],
-      "todos": []
-    },
-    {
-      "id": "w3-05",
-      "title": {
-        "en": "Project: development",
-        "es": "Proyecto: desarrollo",
-        "ca": "Projecte: desenvolupament"
-      },
-      "world": 3,
-      "stage": "final-project",
-      "category": "project",
-      "optional": false,
-      "summary": {
-        "en": "Project: development",
-        "es": "Proyecto: desarrollo",
-        "ca": "Projecte: Desenvolupament"
-      },
-      "contents": [
-        {
-          "en": "Project: development",
-          "es": "Proyecto: desarrollo",
-          "ca": "Projecte: Desenvolupament"
-        }
-      ],
-      "todos": []
-    },
-    {
-      "id": "w3-06",
-      "title": {
-        "en": "Project: development (II)",
-        "es": "Proyecto: desarrollo (II)",
-        "ca": "Projecte: desenvolupament (II)"
-      },
-      "world": 3,
-      "stage": "final-project",
-      "category": "project",
-      "optional": false,
-      "summary": {
-        "en": "Project: development",
-        "es": "Proyecto: desarrollo",
-        "ca": "Projecte: Desenvolupament"
-      },
-      "contents": [
-        {
-          "en": "Project: development",
-          "es": "Proyecto: desarrollo",
-          "ca": "Projecte: Desenvolupament"
-        }
-      ],
       "todos": [],
       "deliverable": {
         "label": "Treball Final d'Assignatura, Set Up",
@@ -1499,61 +1479,11 @@
       }
     },
     {
-      "id": "w3-07",
+      "id": "w3-06",
       "title": {
-        "en": "Project: development (III)",
-        "es": "Proyecto: desarrollo (III)",
-        "ca": "Projecte: desenvolupament (III)"
-      },
-      "world": 3,
-      "stage": "final-project",
-      "category": "project",
-      "optional": false,
-      "summary": {
         "en": "Project: development",
         "es": "Proyecto: desarrollo",
-        "ca": "Projecte: Desenvolupament"
-      },
-      "contents": [
-        {
-          "en": "Project: development",
-          "es": "Proyecto: desarrollo",
-          "ca": "Projecte: Desenvolupament"
-        }
-      ],
-      "todos": []
-    },
-    {
-      "id": "w3-08",
-      "title": {
-        "en": "Project: development (IV)",
-        "es": "Proyecto: desarrollo (IV)",
-        "ca": "Projecte: desenvolupament (IV)"
-      },
-      "world": 3,
-      "stage": "final-project",
-      "category": "project",
-      "optional": false,
-      "summary": {
-        "en": "Project: development",
-        "es": "Proyecto: desarrollo",
-        "ca": "Projecte: Desenvolupament"
-      },
-      "contents": [
-        {
-          "en": "Project: development",
-          "es": "Proyecto: desarrollo",
-          "ca": "Projecte: Desenvolupament"
-        }
-      ],
-      "todos": []
-    },
-    {
-      "id": "w3-09",
-      "title": {
-        "en": "Project: development (V)",
-        "es": "Proyecto: desarrollo (V)",
-        "ca": "Projecte: desenvolupament (V)"
+        "ca": "Projecte: desenvolupament"
       },
       "world": 3,
       "stage": "final-project",
