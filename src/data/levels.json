@@ -1431,18 +1431,28 @@
       "category": "project",
       "optional": false,
       "summary": {
-        "en": "Final project: software & hardware set-up",
-        "es": "Trabajo final: set up de software y hardware",
-        "ca": "Projecte Final d'Assignatura: Set up Software & Hardware"
+        "en": "HoloMIT SDK showcase · Final project: software & hardware set-up",
+        "es": "Showcase de HoloMIT SDK · Trabajo final: set up de software y hardware",
+        "ca": "Showcase d'HoloMIT SDK · Projecte Final d'Assignatura: Set up Software & Hardware"
       },
       "contents": [
+        {
+          "en": "HoloMIT SDK showcase: volumetric video in Unity, Menu and Pilot scenes, build",
+          "es": "Showcase de HoloMIT SDK: vídeo volumétrico en Unity, escenas Menu y Pilot, build",
+          "ca": "Showcase d'HoloMIT SDK: vídeo volumètric a Unity, escenes Menu i Pilot, build"
+        },
         {
           "en": "Final project: software & hardware set-up",
           "es": "Trabajo final: set up de software y hardware",
           "ca": "Projecte Final d'Assignatura: Set up Software & Hardware"
         }
       ],
-      "todos": []
+      "todos": [],
+      "slides": {
+        "type": "canva",
+        "source": "https://www.canva.com/design/DAHZeLHA_S8/aZA9wqCn0QnPKUS8yg0hvA/view?embed"
+      },
+      "bibliography": "content/bibliography/w3-04.md"
     },
     {
       "id": "w3-05",
