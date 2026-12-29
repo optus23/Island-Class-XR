@@ -1491,27 +1491,42 @@
     {
       "id": "w3-06",
       "title": {
-        "en": "Project: development",
-        "es": "Proyecto: desarrollo",
-        "ca": "Projecte: desenvolupament"
+        "en": "How to present your project",
+        "es": "Cómo presentar tu proyecto",
+        "ca": "Com presentar el teu projecte"
       },
       "world": 3,
       "stage": "final-project",
       "category": "project",
       "optional": false,
       "summary": {
-        "en": "Project: development",
-        "es": "Proyecto: desarrollo",
-        "ca": "Projecte: Desenvolupament"
+        "en": "How to present your project: speech and presentation · Final project: development",
+        "es": "Cómo presentar tu proyecto: discurso y presentación · Trabajo final: desarrollo",
+        "ca": "Com presentar el teu projecte: discurs i presentació · Projecte Final d'Assignatura: Desenvolupament"
       },
       "contents": [
         {
-          "en": "Project: development",
-          "es": "Proyecto: desarrollo",
-          "ca": "Projecte: Desenvolupament"
+          "en": "Improve your speech: honesty, a good opening, structure, breathing and body language",
+          "es": "Mejora tu discurso: honestidad, un buen inicio, estructura, respiración y lenguaje no verbal",
+          "ca": "Millora el teu discurs: honestedat, un bon inici, estructura, respiració i llenguatge no verbal"
+        },
+        {
+          "en": "Improve your presentation: visual support, storytelling, humour and innovation",
+          "es": "Mejora tu presentación: apoyo visual, contar historias, humor e innovación",
+          "ca": "Millora la teva presentació: suport visual, explicar històries, humor i innovació"
+        },
+        {
+          "en": "Final project: development",
+          "es": "Trabajo final: desarrollo",
+          "ca": "Projecte Final d'Assignatura: Desenvolupament"
         }
       ],
-      "todos": []
+      "todos": [],
+      "slides": {
+        "type": "canva",
+        "source": "https://www.canva.com/design/DAHHUl4iuAA/JQDOEXO7kXID75hacnXviw/view?embed"
+      },
+      "bibliography": "content/bibliography/w3-06.md"
     },
     {
       "id": "w3-boss",

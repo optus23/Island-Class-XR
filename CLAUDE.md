@@ -433,7 +433,7 @@ and 21 December falls off the end. The course is **26**.
 **AND WORLD 3 LOST THREE DEVELOPMENT DAYS.** Marc, 9 December 2026: four
 yellow dots left counting that day, then the castle. 3-3 became the VR Game
 Design class, the set up moved to 3-4 and 3-5 (its hand-in flag with it, on
-3-5), 3-6 is the one development day, and `w3-07`..`w3-09` were deleted. The
+3-5), 3-6 is the one development day (and how to present the project), and `w3-07`..`w3-09` were deleted. The
 course is **23**. His DAY 18 cover reads "Session 18 / 22": the numerator is
 still one behind, so the 22 is his count, not the island's.
 
