@@ -1457,20 +1457,30 @@
     {
       "id": "w3-05",
       "title": {
-        "en": "Project: the set-up hand-in",
-        "es": "Proyecto: entrega del set up",
-        "ca": "Projecte: entrega del set up"
+        "en": "Biometric data and ethics in XR",
+        "es": "Datos biométricos y ética en XR",
+        "ca": "Dades biomètriques i ètica en XR"
       },
       "world": 3,
       "stage": "final-project",
       "category": "project",
       "optional": false,
       "summary": {
-        "en": "Final project: software & hardware set-up · Final project hand-in: set-up",
-        "es": "Trabajo final: set up de software y hardware · Entrega del trabajo final: set up",
-        "ca": "Projecte Final d'Assignatura: Set up Software & Hardware · Entrega Treball Final d'Assignatura: Set Up"
+        "en": "Biometric data and ethics in XR · Final project: software & hardware set-up · Final project hand-in: set-up",
+        "es": "Datos biométricos y ética en XR · Trabajo final: set up de software y hardware · Entrega del trabajo final: set up",
+        "ca": "Dades biomètriques i ètica en XR · Projecte Final d'Assignatura: Set up Software & Hardware · Entrega Treball Final d'Assignatura: Set Up"
       },
       "contents": [
+        {
+          "en": "Biometric data and ethics in XR: privacy, AI, health, inclusivity and identity",
+          "es": "Datos biométricos y ética en XR: privacidad, IA, salud, inclusividad e identidad",
+          "ca": "Dades biomètriques i ètica en XR: privacitat, IA, salut, inclusivitat i identitat"
+        },
+        {
+          "en": "From storytelling to storyliving",
+          "es": "Del storytelling al storyliving",
+          "ca": "De l'storytelling a l'storyliving"
+        },
         {
           "en": "Final project: software & hardware set-up",
           "es": "Trabajo final: set up de software y hardware",
@@ -1486,7 +1496,12 @@
       "deliverable": {
         "label": "Treball Final d'Assignatura, Set Up",
         "kind": "graded"
-      }
+      },
+      "slides": {
+        "type": "canva",
+        "source": "https://www.canva.com/design/DAHHUrmLpdk/G_m03wKX5zApQXDFccsgIQ/view?embed"
+      },
+      "bibliography": "content/bibliography/w3-05.md"
     },
     {
       "id": "w3-06",
